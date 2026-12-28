@@ -8,8 +8,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-19 11:12+0000\n"
-"Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
+"PO-Revision-Date: 2026-12-28 16:53+0000\n"
+"Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/nvrebar/app/de/>\n"
 "Language: de\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -152,3 +152,138 @@ msgid "ui.savedConfigurationUnavailableRefresh"
 msgstr ""
 "Bitte aktualisieren Sie das System, um die gespeicherten Einstellungen zu "
 "laden."
+
+msgid "ui.builtInGpuListOnlyDescription"
+msgstr ""
+"Übernehmen Sie die angegebenen Größen für Ihre erkannten Turing-"
+"Grafikkarten, alle anderen Grafikkarten bleiben unverändert."
+
+msgid "ui.builtInGpuListFallbackDescription"
+msgstr "Fügen Sie fehlende Turing-Grafikkarten mit 2 GiB zur Liste hinzu."
+
+msgid "ui.defaultNoPciResize"
+msgstr "Standard (PCI-Brückengröße unverändert)"
+
+msgid "ui.anySupportedSize"
+msgstr "Beliebige unterstützte Größe"
+
+msgid "ui.selectedGpusOnly"
+msgstr "Nur ausgewählte GPUs"
+
+msgid "ui.gpuStrapsOnly"
+msgstr "Nur GPU-Straps"
+
+msgid "ui.targetPciBarSizeGuidance"
+msgstr ""
+"Verwenden Sie die oben gewählte Erweiterungsoption, indem Sie die "
+"Standardeinstellung beibehalten. Eine hier festgelegte Größe gilt auch für "
+"andere kompatible PCI-Geräte und schränkt deren Anpassungsmöglichkeiten ein."
+
+msgid "ui.gpuRulesExplained"
+msgstr ""
+"Mit individuellen Regeln können Sie für einzelne GPUs andere Größen "
+"festlegen oder GPUs von der Konfiguration ausnehmen. Diese Regeln "
+"überschreiben die oben gewählte Option."
+
+msgid "ui.checkSetupVariableChanges"
+msgstr "Erweiterung bei Änderungen der BIOS-Einstellungen deaktivieren"
+
+msgid "ui.compareTheSetupVariableFingerprintBeforeApplyingConfiguration"
+msgstr ""
+"Nach Änderungen an den BIOS-Einstellungen oder einer CMOS-Wiederherstellung "
+"sollten Sie die Einstellungen erneut prüfen und die Erweiterung wieder "
+"aktivieren."
+
+msgid "ui.overrideBarSizeMaskGlobally"
+msgstr "Nicht gelistete GPU-Größen zulassen"
+
+msgid "ui.advertiseTheConfiguredSizeWhenCapabilityMasksDiffer"
+msgstr ""
+"Verwenden Sie diese Option, wenn die GPU die gewählte Größe nicht "
+"unterstützt."
+
+msgid "ui.settingsFileHint"
+msgstr ""
+"Erstellen Sie eine Sicherung Ihrer Einstellungen, bevor Sie Hardware "
+"austauschen oder die CMOS zurücksetzen. Die Sicherungsdatei können Sie "
+"später hier neuladen, um Ihre Einstellungen wiederherzustellen. Stellen Sie "
+"vor einem Hardwaretausch sicher, dass Sie die Erweiterung deaktiviert und "
+"die Änderung gespeichert haben, bevor Sie den Rechner herunterfahren."
+
+msgid "ui.saveSettingsToFile"
+msgstr "Als Datei speichern"
+
+#. Button. Opens a file chooser and reads the app's saved BAR settings from the chosen file.
+msgid "ui.loadSettingsFromFile"
+msgstr "Aus Datei laden"
+
+msgid "ui.settingsFileSaved"
+msgstr "Einstellungen als Datei gespeichert"
+
+msgid "ui.settingsFileLoaded"
+msgstr "Einstellungen aus Datei geladen"
+
+msgid "ui.reviewTheLoadedDraftThenSave"
+msgstr ""
+"Überprüfen Sie die geladenen Einstellungen und speichern Sie diese "
+"anschließend."
+
+msgid "ui.configurationWrittenAndReadBack"
+msgstr "Einstellungen gespeichert"
+
+msgid "ui.barSettingsSavedAndReadBack"
+msgstr "BAR-Einstellungen gespeichert"
+
+msgid "ui.settingsSaveUsesTheCurrentTopologyAndConfigurationTokensThenReadsTheValueBack"
+msgstr "Die Änderungen werden nach einem Systemneustart wirksam."
+
+msgid "ui.selectedFirmwareImage"
+msgstr "Ausgewählte Firmware-Datei"
+
+msgid "ui.chooseAVendorBiosImageOrEnterAnAbsolutePath"
+msgstr ""
+"Wählen Sie eine BIOS-Datei des Geräteherstellers aus oder geben Sie den "
+"absoluten Dateipfad an"
+
+msgid "ui.compatibilityRule"
+msgstr "Kompatibilitätsregel"
+
+#. Badge beside the option the app recommends, in capitals.
+msgid "ui.recommended"
+msgstr "EMPFOHLEN"
+
+msgid "ui.noApplicableRulesInThisCatalog"
+msgstr "Es wurden keine passenden Änderungen gefunden."
+
+msgid "ui.explicitRiskAcknowledgements"
+msgstr "Auswahl bestätigen"
+
+msgid "ui.iReviewedThisRiskForTheAnalyzedFirmware"
+msgstr "Ich habe die Änderung mit dem untersuchten Dateibild abgeglichen."
+
+msgid "ui.patchEveryDetectedDxeFirmwareDomain"
+msgstr "Treiber in alle Start- und Wiederherstellungsumgebungen einbinden"
+
+msgid "ui.patchEveryDxeDomainExplanation"
+msgstr ""
+"Es werden dadurch auch die BIOS-Wiederherstellungsbereiche verändert. Sie "
+"benötigen daher USB Flashback oder ein externes SPI-Programmiergerät, mit "
+"dem sich das BIOS selbst dann wiederherstellen lässt, wenn der Computer "
+"nicht mehr startet."
+
+msgid "ui.checkCurrentBootRustDxeStatus"
+msgstr "Treiber nach dem Neustart prüfen"
+
+msgid "ui.deploymentPackageDestination"
+msgstr "Speicherort des Bereitstellungspakets"
+
+msgid "ui.reviewTheResultInTheOwningToolThenRecordThisStep"
+msgstr ""
+"Wenn die Prüfung mit diesem Werkzeug erfolgreich war, können Sie diesen "
+"Schritt als abgeschlossen markieren."
+
+msgid "ui.discardUnsavedEditsAndRefreshHardware"
+msgstr "Ungespeicherte Änderungen verwerfen und Hardware neu laden?"
+
+msgid "ui.blocked"
+msgstr "Blockiert"
