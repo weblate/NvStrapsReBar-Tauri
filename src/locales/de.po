@@ -8,7 +8,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-28 16:53+0000\n"
+"PO-Revision-Date: 2026-12-29 21:52+0000\n"
 "Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/nvrebar/app/de/>\n"
 "Language: de\n"
@@ -104,10 +104,10 @@ msgid "ui.motherboardIdentityUnavailable"
 msgstr "Mainboard nicht erkannt"
 
 msgid "ui.checkingResizableBar"
-msgstr "Resizable BAR wird geprüft…"
+msgstr "Resizable-BAR wird geprüft…"
 
 msgid "ui.resizableBarActive"
-msgstr "Resizable BAR aktiv"
+msgstr "Resizable-BAR aktiv"
 
 msgid "ui.resizableBarStatusUnavailable"
 msgstr "Resizable-BAR-Status unbekannt"
@@ -241,9 +241,7 @@ msgid "ui.selectedFirmwareImage"
 msgstr "Ausgewählte Firmware-Datei"
 
 msgid "ui.chooseAVendorBiosImageOrEnterAnAbsolutePath"
-msgstr ""
-"Wählen Sie eine BIOS-Datei des Geräteherstellers aus oder geben Sie den "
-"absoluten Dateipfad an"
+msgstr "BIOS-Datei des Herstellers auswählen oder absoluten Dateipfad eingeben"
 
 msgid "ui.compatibilityRule"
 msgstr "Kompatibilitätsregel"
@@ -262,7 +260,7 @@ msgid "ui.iReviewedThisRiskForTheAnalyzedFirmware"
 msgstr "Ich habe die Änderung mit dem untersuchten Dateibild abgeglichen."
 
 msgid "ui.patchEveryDetectedDxeFirmwareDomain"
-msgstr "Treiber in alle Start- und Wiederherstellungsumgebungen einbinden"
+msgstr "Treiberintegration in alle Start- und Wiederherstellungsbereiche"
 
 msgid "ui.patchEveryDxeDomainExplanation"
 msgstr ""
@@ -287,3 +285,226 @@ msgstr "Ungespeicherte Änderungen verwerfen und Hardware neu laden?"
 
 msgid "ui.blocked"
 msgstr "Blockiert"
+
+msgid "ui.theAnalyzerFoundNoSupportedMatch"
+msgstr "Der Analysator hat keine passende Unterstützung gefunden."
+
+msgid "ui.deploymentPlan"
+msgstr "Bereitstellungsplan"
+
+msgid "ui.compareCurrentHardwareBiosTopologyAndSourceImage"
+msgstr "Computer und BIOS-Datei prüfen"
+
+msgid "ui.recordTheFirmwareRecoveryRoute"
+msgstr "Firmware-Wiederherstellungspfad erfassen"
+
+msgid "ui.preserveAndHashTheSourceFirmwareImage"
+msgstr "Originale BIOS-Datei sichern"
+
+msgid "ui.buildAndInspectTheRustDxeDriver"
+msgstr "NvStrapsReBar-Treiber vorbereiten"
+
+msgid "ui.injectTheDriverAndInspectTheFirmwareArtifact"
+msgstr "Treiberintegration in die BIOS-Datei"
+
+msgid "ui.flashWithTheDocumentedVendorRoute"
+msgstr "Aktualisieren Sie die Firmware über den dokumentierten Herstellerweg"
+
+msgid "ui.confirmFirmwareSetupValues"
+msgstr "Firmware-Einstellungen bestätigen"
+
+msgid "ui.bootWindowsAfterTheFirmwareHandoff"
+msgstr "Windows nach der BIOS-Installation starten"
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.bootWindowsAfterTheFirmwareHandoff"
+msgstr "Linux nach der BIOS-Installation starten"
+
+msgid "ui.readTheFirmwareDriverStatus"
+msgstr "Firmware-Treiberstatus auslesen"
+
+msgid "ui.writeAndReadBackTheNvstrapsrebarConfiguration"
+msgstr "BAR-Einstellungen speichern"
+
+msgid "ui.restartAfterConfiguration"
+msgstr "Nach der Konfiguration neu starten"
+
+msgid "ui.observeResizableBarThroughNvidiaTelemetry"
+msgstr "Aktivierung von Resizable-BAR prüfen"
+
+msgid "ui.configureNvidiaApplicationProfiles"
+msgstr "NVIDIA-Anwendungsprofile konfigurieren"
+
+msgid "ui.applyTheProfileSLegacyBoardPatchBundle"
+msgstr "Legacy-Board-Patchpaket aus dem Profil anwenden"
+
+msgid "ui.selectTheExportedArtifactInTheDocumentedVendorTool"
+msgstr "Wählen Sie die exportierte BIOS-Datei im Programm des Herstellers aus."
+
+msgid "ui.recordCompletionAfterTheVendorToolReportsSuccess"
+msgstr ""
+"Markieren Sie diesen Schritt als abgeschlossen, sobald das Programm des "
+"Herstellers einen erfolgreichen Abschluss meldet."
+
+msgid "ui.keepPowerConnectedDuringFlashingAndKeepTheRecoveryFilesNearby"
+msgstr ""
+"Stellen Sie sicher, dass die Stromversorgung während der Aktualisierung der "
+"Firmware nicht unterbrochen wird und Sie die Wiederherstellungsdateien "
+"griffbereit haben."
+
+msgid "ui.enableNativeRebarAndAbove4gDecodingAndDisableCsm"
+msgstr ""
+"Aktivieren Sie die Optionen Native ReBAR und Above 4G Decoding und "
+"deaktivieren Sie anschließend den CSM-Modus."
+
+msgid "ui.saveTheseFirmwareSetupValuesThenReturnToRecordTheStep"
+msgstr ""
+"Speichern Sie diese Firmware-Einstellungen und kehren Sie anschließend "
+"zurück, um den Schritt festzuhalten."
+
+msgid "ui.enableAbove4gDecodingAndDisableCsmThisLegacyRouteUsesNvstrapsrebarInsteadOfNativeMotherboardRebar"
+msgstr ""
+"Aktivieren Sie die Option Above 4G Decoding und deaktivieren Sie "
+"anschließend den CSM-Modus. Bei dieser Methode übernimmt NvStrapsReBar die "
+"ReBAR-Funktion, anstatt die native Mainboard-Unterstützung zu verwenden."
+
+msgid "ui.manualStepRecordedInTheDeploymentPlan"
+msgstr "Der manuelle Schritt wurde im Bereitstellungsplan festgehalten."
+
+msgid "ui.currentBootAndRustDxeStatusRecorded"
+msgstr "Treiber startet nach dem Neustart"
+
+msgid "ui.currentWindowsBootAndRustDxeStatusRecorded"
+msgstr ""
+"Der Treiber wurde gestartet, sodass Sie nun mit den BAR-Einstellungen "
+"fortfahren können."
+
+msgid "ui.deploymentConfigurationWrittenAndReadBack"
+msgstr ""
+"Die BAR-Einstellungen wurden gespeichert und werden nach einem Neustart von "
+"Windows übernommen."
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.deploymentConfigurationWrittenAndReadBack"
+msgstr ""
+"Die BAR-Einstellungen wurden gespeichert und werden nach einem Neustart von "
+"Linux übernommen."
+
+msgid "ui.configurationRestartDetailsLoadedForReview"
+msgstr "Die Details zum Konfigurationsneustart wurden zur Überprüfung geladen."
+
+msgid "ui.configurationRestartRequestAccepted"
+msgstr "Anfrage zum Konfigurationsneustart angenommen"
+
+msgid "ui.windowsAcceptedTheRestartRequestReturnAfterTheNextBoot"
+msgstr ""
+"Die Neustartanforderung wurde von Windows angenommen, sodass Sie nach dem "
+"nächsten Systemstart zurückkehren können."
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.windowsAcceptedTheRestartRequestReturnAfterTheNextBoot"
+msgstr ""
+"Die Neustartanforderung wurde von Linux angenommen, sodass Sie nach dem "
+"nächsten Systemstart zurückkehren können."
+
+msgid "ui.windowsBootTimeRecorded"
+msgstr "Windows-Startzeit erfasst"
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.windowsBootTimeRecorded"
+msgstr "Linux-Startzeit erfasst"
+
+msgid "ui.windowsBootAfterTheConfigurationReadBackRecorded"
+msgstr "Nach dem Speichern der Einstellungen wurde Windows neu gestartet."
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.windowsBootAfterTheConfigurationReadBackRecorded"
+msgstr "Nach dem Speichern der Einstellungen wurde Linux neu gestartet."
+
+msgid "ui.resizableBarObserved"
+msgstr "Resizable-BAR erkannt"
+
+msgid "ui.nvidiaBar1DataRecordedForThisProfile"
+msgstr "Bei allen GPUs dieses Profils ist Resizable-BAR aktiv."
+
+msgid "ui.chooseAndInspectTheFirmwareImageFirst"
+msgstr "Wählen Sie zunächst die Firmware-Datei aus und prüfen Sie diese."
+
+msgid "ui.sourceFirmwareInspectedSizeAndSha256Recorded"
+msgstr "Die BIOS-Datei wurde geladen."
+
+msgid "ui.analyzeThisFirmwareImageBeforeSelectingLegacyRules"
+msgstr ""
+"Bevor Sie die Legacy-Regeln festlegen, sollten Sie zunächst die Firmware-"
+"Datei untersuchen."
+
+msgid "ui.waitForTheImageAnalysisToFinish"
+msgstr "Warten Sie, bis die Bildanalyse abgeschlossen ist."
+
+msgid "ui.legacyAnalysisCompleteSourceFingerprintAndRuleResultsRecorded"
+msgstr ""
+"Nach dem Abschluss der Analyse können Sie nun unten die gewünschten "
+"Änderungen auswählen."
+
+msgid "ui.selectedLegacyRulesAreLinkedToThisFirmwareFingerprintTheProfileIsReadyToCreate"
+msgstr ""
+"Da die ausgewählten Änderungen nun dieser Datei zugeordnet sind, können Sie "
+"das Profil erstellen."
+
+msgid "ui.above4gDecodingCompatibilityRule"
+msgstr "Kompatibilitätsregel für Above 4G Decoding"
+
+msgid "ui.dsdtResourceWindowCompatibilityPatch"
+msgstr "Kompatibilitätsanpassung für DSDT-Ressourcenbereiche"
+
+msgid "ui.compressedVendorSpecificCompatibilityPatch"
+msgstr "Komprimierte Kompatibilitätsanpassung des Herstellers"
+
+msgid "ui.thisBuildDoesNotSupportTheCompressedSection"
+msgstr "Diese Version unterstützt den komprimierten Abschnitt nicht."
+
+msgid "ui.useMFlashToSelectTheExportedVendorFormatImage"
+msgstr ""
+"Verwenden Sie M-FLASH zur Auswahl der exportierten BIOS-Datei im "
+"Herstellerformat."
+
+msgid "ui.msiFlashBiosButtonRecoveryMsiRomAtUsbRootRearFlashBiosPortPhysicalButton"
+msgstr ""
+"BIOS-Wiederherstellung mit der Flash-BIOS-Taste von MSI: MSI.ROM im USB-"
+"Hauptverzeichnis, rückseitiger BIOS-USB-Anschluss, Taste am Mainboard."
+
+msgid "ui.machineProfileCreatedSourceImageFingerprintRecorded"
+msgstr "Profil erstellt."
+
+msgid "ui.firmwareArtifactPreparedRustDriverInsertedAndSha256Recorded"
+msgstr "Exportieren Sie die vorbereitete BIOS-Datei für die Installation."
+
+msgid "ui.currentManualStepLoadedForReview"
+msgstr "Der manuelle Schritt steht Ihnen nun zur Überprüfung bereit."
+
+msgid "ui.deploymentPackageExportedOpenItInTheVendorToolForFlashing"
+msgstr ""
+"Öffnen Sie das exportierte Bereitstellungspaket im Programm des Herstellers, "
+"um die Firmware zu aktualisieren."
+
+msgid "ui.firmwareSetupRestartDetailsLoadedForReview"
+msgstr ""
+"Die Neustartdetails der Firmware-Konfiguration stehen Ihnen zur Überprüfung "
+"bereit."
+
+msgid "ui.windowsIsNotRunningInUefiModeFirmwareVariablesAreUnavailable"
+msgstr ""
+"Damit Sie diese Einstellungen nutzen können, muss Windows im UEFI-Modus "
+"gestartet werden."
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.windowsIsNotRunningInUefiModeFirmwareVariablesAreUnavailable"
+msgstr ""
+"Damit Sie diese Einstellungen nutzen können, muss Linux im UEFI-Modus "
+"gestartet werden."
