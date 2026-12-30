@@ -8,7 +8,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-29 21:52+0000\n"
+"PO-Revision-Date: 2026-12-30 22:52+0000\n"
 "Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/nvrebar/app/de/>\n"
 "Language: de\n"
@@ -25,7 +25,7 @@ msgstr "Keine Turing-GPU erkannt"
 
 msgid "ui.overviewNoTargetGpuDetail"
 msgstr ""
-"Dieses Programm dient zur Konfiguration von NVIDIA-Grafikkarten der Turing-"
+"Dieses Programm dient zur Konfiguration von NVIDIA-GPUs der Turing-"
 "Generation. Bitte überprüfen Sie vor der Installation, welche Grafikkarten "
 "von Windows erkannt werden."
 
@@ -33,7 +33,7 @@ msgstr ""
 msgctxt "linux"
 msgid "ui.overviewNoTargetGpuDetail"
 msgstr ""
-"Dieses Programm dient zur Konfiguration von NVIDIA-Grafikkarten der Turing-"
+"Dieses Programm dient zur Konfiguration von NVIDIA-GPUs der Turing-"
 "Generation. Bitte überprüfen Sie vor der Installation, welche Grafikkarten "
 "von Linux erkannt werden."
 
@@ -508,3 +508,253 @@ msgid "ui.windowsIsNotRunningInUefiModeFirmwareVariablesAreUnavailable"
 msgstr ""
 "Damit Sie diese Einstellungen nutzen können, muss Linux im UEFI-Modus "
 "gestartet werden."
+
+msgid "ui.administratorAccessIsRequiredToReadOrSaveUefiSettings"
+msgstr ""
+"Zum Lesen und Speichern der UEFI-Einstellungen benötigen Sie "
+"Administratorrechte."
+
+msgid "ui.noNvidiaDisplayAdaptersWereDetected"
+msgstr "Es wurden keine NVIDIA-Grafikadapter erkannt."
+
+msgid "ui.s3ResumeReconfigurationIsDisabledTestS3ResumeOnThisComputer"
+msgstr ""
+"Prüfen Sie, ob die Bildausgabe nach dem Aufwachen aus dem Energiesparmodus "
+"(S3) weiterhin funktioniert."
+
+msgid "ui.theCurrentSettingsDoNotSelectAnyDetectedNvidiaGpu"
+msgstr ""
+"Mit diesen Einstellungen wird keine NVIDIA-GPU in diesem PC angesprochen."
+
+msgid "ui.general"
+msgstr "Allgemein"
+
+msgid "ui.dsdtModification"
+msgstr "DSDT-Anpassung"
+
+msgid "ui.nvramWhitelistChange"
+msgstr "NVRAM-Zulassungsänderungsliste"
+
+msgid "ui.usbControllerBlacklist"
+msgstr "USB-Controller-Ausschlussliste"
+
+msgid "ui.automated"
+msgstr "Automatisiert"
+
+msgid "ui.physicalConfirmation"
+msgstr "Physische Bestätigung"
+
+msgid "ui.manualFirmwareGate"
+msgstr "Manueller Firmware-Schritt"
+
+msgid "ui.externalTool"
+msgstr "Externes Werkzeug"
+
+msgid "ui.restartGate"
+msgstr "Neustartschritt"
+
+msgid "ui.completed"
+msgstr "Abgeschlossen"
+
+msgid "ui.ready"
+msgstr "Bereit"
+
+msgid "ui.pending"
+msgstr "Ausstehend"
+
+msgid "ui.applicable"
+msgstr "Anwendbar"
+
+msgid "ui.absent"
+msgstr "Fehlend"
+
+msgid "ui.blockedState"
+msgstr "Blockiert"
+
+msgid "ui.requires"
+msgstr "Erforderlich"
+
+#, python-brace-format
+msgid "ui.ruleMatchScope"
+msgstr "Geltungsbereich der Regel {rule}"
+
+#, python-brace-format
+msgid "ui.ruleExactMatches"
+msgstr "Treffer: {count}"
+
+#, python-brace-format
+msgid "ui.rulesAbsentFromImage"
+msgstr "Nicht auswählbare Regeln, die in dieser Datei fehlen: {count}"
+
+#, python-brace-format
+msgid "ui.completionRecordedAt"
+msgstr "Abgeschlossen um {time}"
+
+#, python-brace-format
+msgid "ui.configurationSaved"
+msgstr ""
+"Es wurden um {time} {bytes} Bytes gespeichert, die Änderungen werden jedoch "
+"erst nach einem Neustart von Windows wirksam."
+
+#. Shown on Linux in place of the entry with the same id and no context.
+#, python-brace-format
+msgctxt "linux"
+msgid "ui.configurationSaved"
+msgstr ""
+"Es wurden um {time} {bytes} Bytes gespeichert, die Änderungen werden jedoch "
+"erst nach einem Neustart von Linux wirksam."
+
+#, python-brace-format
+msgid "ui.bootRecordedAfterConfiguration"
+msgstr ""
+"Die Konfiguration wurde um {savedTime} ausgelesen, der letzte Systemstart "
+"erfolgte jedoch erst um {bootTime}."
+
+#, python-brace-format
+msgid "ui.profileGpusObserved"
+msgstr "Es wurden alle GPUs des Profils erkannt (XML {hash})."
+
+#, python-brace-format
+msgid "ui.editorProcessLaunched"
+msgstr ""
+"Nach dem Start des Editorprozesses {processId} können Sie die Richtlinie "
+"bearbeiten und das Ergebnis entsprechend erfassen."
+
+#, python-brace-format
+msgid "ui.legacyProfileCreated"
+msgstr "Das Profil wurde mit {ruleCount} Kompatibilitätsanpassungen erstellt."
+
+msgid "ui.legacyProfileCreatedWithOneRule"
+msgstr "Das Profil wurde mit 1 Kompatibilitätsanpassung erstellt."
+
+#, python-brace-format
+msgid "ui.hardwareCheckDifferences"
+msgstr ""
+"Aufgrund von {differenceCount} Abweichungen bei der Hardwareprüfung können "
+"Sie die Bereitstellung erst fortsetzen, wenn das ausgewählte Profil mit der "
+"Hardware übereinstimmt."
+
+#, python-brace-format
+msgid "ui.analysisFailedRetryImage"
+msgstr "Analyse fehlgeschlagen: {detail}"
+
+#, python-brace-format
+msgid "ui.deploymentOperationFailed"
+msgstr "Bereitstellung fehlgeschlagen: {detail}"
+
+msgid "ui.driverUnconfigured"
+msgstr "Nicht konfiguriert"
+
+msgid "ui.driverGpuUnconfigured"
+msgstr "GPU nicht konfiguriert"
+
+msgid "ui.driverNotLoaded"
+msgstr "Nicht geladen"
+
+msgid "ui.machineIdentityUnavailable"
+msgstr "Systemidentität nicht verfügbar"
+
+msgid "ui.driverAdviceParseError"
+msgstr ""
+"Da die gespeicherte Konfiguration nicht ausgelesen werden konnte, wird sie "
+"beim erneuten Speichern überschrieben."
+
+msgid "ui.driverAdviceEfiError"
+msgstr ""
+"Beim Start des Treibers kam es zu einem unerwarteten Fehler. Starten Sie "
+"Windows neu und speichern Sie Ihre Einstellungen erneut, falls der Fehler "
+"danach wieder auftritt."
+
+msgid "ui.driverAdviceSetupVariable"
+msgstr ""
+"Wenn Sie die Option „Erweiterung bei Änderungen der BIOS-Einstellungen "
+"deaktivieren“ ausschalten, wird nicht mehr geprüft, ob Änderungen an den "
+"BIOS-Einstellungen vorgenommen wurden."
+
+msgid "ui.driverStatusUnavailable"
+msgstr "Treiberstatus nicht verfügbar"
+
+msgid "ui.firmwareInjectionInvalidDriverFfs"
+msgstr ""
+"Da der mitgelieferte DXE-Treiber ungültig ist, installieren Sie "
+"NvStrapsReBar bitte erneut oder aktualisieren Sie das Programm zur Behebung "
+"des Fehlers."
+
+msgid "ui.firmwareInjectionInvalidFirmware"
+msgstr ""
+"Da die von Ihnen ausgewählte Datei nicht unterstützt wird, laden Sie sich "
+"bitte eine aktuelle BIOS-Datei beim Hersteller herunter und versuchen Sie es "
+"erneut."
+
+msgid "ui.firmwareInjectionDriverAlreadyPresent"
+msgstr ""
+"Da die von Ihnen ausgewählte Firmware bereits den NvStrapsReBar-DXE-Treiber "
+"enthält, wählen Sie bitte eine unveränderte BIOS-Datei aus."
+
+msgid "ui.firmwareInjectionCompressionFailure"
+msgstr ""
+"Da die von Ihnen ausgewählte Firmware einen nicht wiederherstellbaren "
+"komprimierten Bereich enthält, laden Sie sich bitte eine aktuelle BIOS-Datei "
+"beim Hersteller herunter."
+
+msgid "ui.firmwareInjectionUnsupportedCapsule"
+msgstr ""
+"Da die von Ihnen ausgewählte BIOS-Update-Datei hier nicht verwendet werden "
+"kann, nutzen Sie bitte eine vollständige BIOS-Sicherung vom Mainboard oder "
+"eine BIOS-Bereichssicherung mit geprüfter Zuordnung. Verwenden Sie keine "
+"extrahierten Teilbereiche dieser Update-Datei."
+
+msgid "ui.firmwareInjectionMalformedCapsule"
+msgstr ""
+"Da die von Ihnen ausgewählte Datei beschädigt oder fehlerhaft ist, laden Sie "
+"sich bitte eine neue BIOS-Datei beim Hersteller herunter und versuchen Sie "
+"es erneut."
+
+msgid "ui.driverCleared"
+msgstr "Entfernt"
+
+msgid "ui.driverBridgeFound"
+msgstr "GPU-Verbindung erkannt"
+
+msgid "ui.driverGpuFound"
+msgstr "GPU erkannt"
+
+#. Shown on Linux in place of the entry with the same id and no context.
+msgctxt "linux"
+msgid "ui.driverAdviceEfiError"
+msgstr ""
+"Beim Start des Treibers kam es zu einem unerwarteten Fehler. Starten Sie "
+"Linux neu und speichern Sie Ihre Einstellungen erneut, falls der Fehler "
+"danach wieder auftritt."
+
+msgid "ui.firmwareInjectionAmbiguousDxeTargets"
+msgstr ""
+"Da dieses BIOS mehrere Start- und Wiederherstellungsbereiche enthält, wählen "
+"Sie USB Flashback oder ein externes SPI-Programmiergerät als "
+"Wiederherstellungsmethode aus, bestätigen Sie die Hinweise und aktivieren "
+"Sie die Option „Treiber in alle Start- und Wiederherstellungsbereiche "
+"integrieren“, bevor Sie das Profil erneut erstellen."
+
+msgid "ui.firmwareInjectionIncompleteDxeTargetCensus"
+msgstr ""
+"Da Teile der von Ihnen ausgewählten Datei nicht ausgelesen werden konnten, "
+"laden Sie sich bitte eine andere offizielle BIOS-Datei beim Hersteller "
+"herunter."
+
+msgid "ui.firmwareInjectionUnsupportedDxeTarget"
+msgstr ""
+"Da das Format der von Ihnen ausgewählten Datei nicht wiederhergestellt "
+"werden kann, laden Sie sich bitte eine andere offizielle BIOS-Datei beim "
+"Hersteller herunter."
+
+msgid "ui.firmwareInjectionNoDxeVolume"
+msgstr ""
+"Da kein passender Ort für die Integration des Treibers gefunden wurde, laden "
+"Sie sich bitte eine andere offizielle BIOS-Datei beim Hersteller herunter."
+
+#, python-brace-format
+msgid "ui.firmwareInjectionInsufficientDxeSpace"
+msgstr ""
+"Da die verbleibenden {availableBytes} Bytes für den Treiber nicht ausreichen "
+"({requiredBytes} Bytes benötigt), laden Sie sich bitte eine andere "
+"offizielle BIOS-Datei beim Hersteller herunter."
