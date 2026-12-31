@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 115dkk <115dkk@users.noreply.hosted.weblate.org>
-# SPDX-FileCopyrightText: 2026 FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>
+# SPDX-FileCopyrightText: 2026, 2027 FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>
 # SPDX-FileCopyrightText: 2026 GitHub webhook <noreply-webhook-github@weblate.org>
 #
 msgid ""
@@ -8,7 +8,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-30 22:52+0000\n"
+"PO-Revision-Date: 2026-12-31 23:52+0000\n"
 "Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/nvrebar/app/de/>\n"
 "Language: de\n"
@@ -758,3 +758,91 @@ msgstr ""
 "Da die verbleibenden {availableBytes} Bytes für den Treiber nicht ausreichen "
 "({requiredBytes} Bytes benötigt), laden Sie sich bitte eine andere "
 "offizielle BIOS-Datei beim Hersteller herunter."
+
+#, python-brace-format
+msgid "ui.firmwareInjectionRecompressedContainerTooLarge"
+msgstr ""
+"Da die verbleibenden {availableBytes} Bytes für die aktualisierten BIOS-"
+"Daten nicht ausreichen ({requiredBytes} Bytes benötigt), laden Sie sich "
+"bitte eine andere offizielle BIOS-Datei beim Hersteller herunter."
+
+#, python-brace-format
+msgid "ui.configureOperationFailed"
+msgstr "Konfiguration fehlgeschlagen: {detail}"
+
+msgid "ui.barSettingsErrorStaleTopology"
+msgstr ""
+"Da es zu einer Änderung der GPU- oder PCI-Topologie kam, aktualisieren Sie "
+"bitte das System, prüfen Sie die Entwürfe und speichern Sie diese erneut."
+
+msgid "ui.barSettingsErrorStaleConfiguration"
+msgstr ""
+"Da sich die gespeicherte BAR-Konfiguration geändert hat, aktualisieren Sie "
+"bitte zunächst das System, bevor Sie diesen Entwurf übernehmen."
+
+msgid "ui.barSettingsErrorControlNotObserved"
+msgstr ""
+"Da die BAR-Einstellungen nicht mehr verfügbar sind, aktualisieren Sie bitte "
+"das System, um den aktuellen Status zu ermitteln."
+
+msgid "ui.barSettingsErrorReadbackMismatch"
+msgstr ""
+"Da die gespeicherten Einstellungen nicht Ihren Änderungen entsprechen, "
+"aktualisieren Sie bitte zunächst das System und überprüfen Sie die "
+"Einstellungen, bevor Sie es erneut versuchen."
+
+msgid "ui.driverAdviceCleared"
+msgstr ""
+"Nach einer Änderung der BIOS-Einstellungen oder einem Zurücksetzen der CMOS "
+"hat NvStrapsReBar die Erweiterung deaktiviert. Prüfen Sie von daher bitte "
+"Ihre BIOS-Einstellungen, aktivieren Sie die Erweiterung anschließend wieder "
+"und speichern Sie diese Änderungen."
+
+msgid "ui.driverAdviceGpuUnconfigured"
+msgstr ""
+"Da die gespeicherte Konfiguration keine GPU-Informationen enthält, ergänzen "
+"Sie diese bitte, indem Sie die BAR-Einstellungen erneut speichern."
+
+msgid "ui.driverAdviceStrapsUnconfirmed"
+msgstr ""
+"Da die ausgewählte Größe noch nicht bestätigt wurde, wählen Sie bitte "
+"manuell eine Zielgröße für die PCI-BAR aus."
+
+msgid "ui.driverAdviceCapabilityMissing"
+msgstr ""
+"Da die GPU keine anpassbaren BAR-Größen aufweist, aktivieren Sie bitte die "
+"Option „Nicht gelistete GPU-Größen zulassen“."
+
+msgid "ui.driverAdviceHardwareMismatch"
+msgstr ""
+"Da die gespeicherte Konfiguration nicht mehr mit der Hardware übereinstimmt, "
+"was durch einen Grafikkarten- oder Steckplatzwechsel verursacht werden kann, "
+"aktualisieren Sie bitte zunächst das System und speichern Sie die "
+"Einstellungen anschließend erneut."
+
+msgid "ui.driverStrapsConfigured"
+msgstr "GPU-ReBAR konfiguriert"
+
+msgid "ui.driverStrapsPreconfigured"
+msgstr "GPU-ReBAR bereits konfiguriert"
+
+msgid "ui.driverStrapsConfirmed"
+msgstr "GPU-Erweiterungseinstellung bestätigt"
+
+msgid "ui.driverDelayElapsed"
+msgstr "GPU bereit zur Konfiguration"
+
+msgid "ui.driverPciRebarConfigured"
+msgstr "GPU-PCI-ReBAR konfiguriert"
+
+msgid "ui.driverStrapsUnconfirmed"
+msgstr "GPU-Erweiterungseinstellung nicht bestätigt"
+
+msgid "ui.driverSizeOverride"
+msgstr "Benutzerdefinierte GPU-Größe übernommen"
+
+msgid "ui.driverCapabilityMissing"
+msgstr "ReBAR-Unterstützung nicht ausgewiesen"
+
+msgid "ui.driverGpuExcluded"
+msgstr "GPU ausgeschlossen"
